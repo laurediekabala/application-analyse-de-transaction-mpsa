@@ -1,0 +1,17 @@
+pandas  
+numpy
+#prefect
+#pyspark
+#dbt-core
+#dbt-mysql
+mysql-connector-python
+sqlalchemy
+polars[rtcompat]
+#duckdb
+#pyodbc
+#pymysql
+plotly
+#matplotlib
+#seaborn
+nbformat>=4.2.0
+streamlit

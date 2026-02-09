@@ -39,4 +39,4 @@ pip.py
 *.ipynb_checkpoints
 
 # Prefect
-.prefect/
+.prefect/data.csv

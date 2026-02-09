@@ -1,2 +1,42 @@
+# Données
 *.csv
 *.parquet
+
+# Environnements virtuels
+pyspark/
+venv/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Credentials (fichiers sensibles)
+credentiel.py
+essaie.py
+pip.py
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Prefect
+.prefect/
